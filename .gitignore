@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+*.egg-info/
+.pytest_cache/
+benchmark_results/
+.venv/
+build/
+dist/

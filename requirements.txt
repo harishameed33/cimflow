@@ -1,0 +1,8 @@
+# Online demo (streamlit_app.py). To install the solver itself: pip install -e .
+numpy>=1.22
+scipy>=1.8
+numba>=0.60
+threadpoolctl>=3
+pandas>=1.5
+matplotlib>=3.6
+streamlit>=1.50,<2

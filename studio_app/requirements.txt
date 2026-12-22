@@ -1,0 +1,4 @@
+# CiMFlow Studio needs these on top of CiMFlow (numpy, scipy, numba).
+streamlit>=1.50
+matplotlib>=3.6
+pandas>=1.5
