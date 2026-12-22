@@ -5,6 +5,8 @@ A fast 2-D incompressible flow solver in Python, by [CiMNor](https://cimnor.org)
 transverse (heave) motion, and closed-box flows such as the lid-driven cavity. It returns force histories (CD, CL)
 and full fields, and needs only NumPy, SciPy, Numba and threadpoolctl.
 
+**[Try the online demo](https://cimflow-v1.streamlit.app/)**, with nothing to install.
+
 ![Vortex shedding behind a square cylinder at Re 100](studio_app/examples_data/welcome.gif)
 
 ## Install
