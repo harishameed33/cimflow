@@ -135,5 +135,9 @@ stretched grid, small benchmarks and the online-demo limits.
 
 ## Licence and citation
 
-MIT, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To cite CiMFlow, use
-[CITATION.cff](CITATION.cff).
+MIT, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To cite CiMFlow:
+
+> Mian, H. H. (2026). *CiMFlow: a compact Python solver for two-dimensional incompressible flow.* Zenodo.
+> https://doi.org/10.5281/zenodo.25520988
+
+The same reference is in [CITATION.cff](CITATION.cff).
